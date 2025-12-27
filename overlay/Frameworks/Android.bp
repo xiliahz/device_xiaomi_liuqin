@@ -5,6 +5,6 @@
 //
 
 runtime_resource_overlay {
-    name: "FrameworksResDiting",
+    name: "FrameworksResLiuqin",
     device_specific: true,
 }

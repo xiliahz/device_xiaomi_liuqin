@@ -1,24 +1,32 @@
-Copyright (C) 2024 The LineageOS Project
+Device configuration for Xiaomi Pad 6 Pro (liuqin)
+=========================================
 
-Device configuration for Xiaomi 12T Pro / Redmi K50 Ultra
-=========================================================
+The Xiaomi Pad 6 Pro is a flagship tablet from Xiaomi.
 
-The Xiaomi 12T Pro / Redmi K50 Ultra (codenamed _"diting"_) is a high-end smartphone from Xiaomi.
-
-It was released in China in August 2022 and globally in October 2022.
+It was released in April 2023.
 
 ## Device specifications
 
 Basic   | Spec Sheet
 -------:|:-------------------------
-Platform | Snapdragon® 8+ Gen 1 (SM8475)
-RAM & Storage | 8GB/128GB, 8GB/256GB, 12GB/256GB, 12GB/512GB (LPDDR5 RAM, UFS 3.1 storage)
-Shipped Android Version | 12
-Battery | Non-removable, 5000 mAh
-Display | 6.67″, 120Hz, 2712x1220 (446 ppi)
-Rear camera | 200MP (Global) / 108MP (China) wide angle, 8MP ultra wide-angle, 2MP macro
-Front camera | 20MP in-display
+SoC     | Qualcomm SM8475 Snapdragon 8+ Gen 1 (4 nm)
+CPU     | Octa-core (1x3.00 GHz Cortex-X2 & 3x2.50 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510)
+GPU     | Adreno 730
+Memory  | 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM
+Shipped Android Version | Android 13
+Battery | Li-Po 8600 mAh, non-removable
+Display | IPS TFT LCD, 1B colors, 144Hz, HDR10, 550 nits (CSOT)
 
 ## Device picture
 
-![Xiaomi 12T Pro](https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1666598561.94078322.png "Xiaomi 12T Pro in black")
+![liuqin](https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1681708013.08067335.png "liuqin")
+
+## Copyright
+
+```
+#
+# Copyright (C) 2023 Paranoid Android
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+```

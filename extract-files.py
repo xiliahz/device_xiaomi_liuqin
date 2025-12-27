@@ -26,8 +26,8 @@ namespace_imports = [
 
 blob_fixups: blob_fixups_user_type = {
     (
-        'vendor/etc/camera/diting_enhance_motiontuning.xml',
-        'vendor/etc/camera/diting_motiontuning.xml',
+        'vendor/etc/camera/liuqin_enhance_motiontuning.xml',
+        'vendor/etc/camera/liuqin_motiontuning.xml',
     ): blob_fixup().regex_replace('xml=version', 'xml version'),
     'vendor/etc/camera/pureView_parameter.xml': blob_fixup().regex_replace(
         r'=([0-9]+)>', r'="\1">'
@@ -57,7 +57,7 @@ blob_fixups: blob_fixups_user_type = {
 }
 
 module = ExtractUtilsModule(
-    'diting',
+    'liuqin',
     'xiaomi',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,

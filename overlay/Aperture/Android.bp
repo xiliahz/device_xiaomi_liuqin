@@ -5,6 +5,6 @@
 //
 
 runtime_resource_overlay {
-    name: "ApertureResDiting",
+    name: "ApertureResLiuqin",
     device_specific: true,
 }

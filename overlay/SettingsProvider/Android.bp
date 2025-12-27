@@ -5,6 +5,6 @@
 //
 
 runtime_resource_overlay {
-    name: "SettingsProviderResDiting",
+    name: "SettingsProviderResLiuqin",
     device_specific: true
 }
